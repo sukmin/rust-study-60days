@@ -15,5 +15,5 @@ fn main() {
 	}
 
 	println!("3의 배수를 모두 더한 값:{sum}");
-	println!("걸린 시간: {:?}", start.elapsed());
+	println!("걸린 시간: {:?}", start.elapsed());rr
 }
